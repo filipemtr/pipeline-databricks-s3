@@ -1,4 +1,4 @@
-# 🌦️ Job de ETL no Databricks (AWS S3)
+# Job de ETL no Databricks (AWS S3)
 
 Pipeline ETL automatizado desenvolvido na estrutura do Databricks e armazenamento dos dados em bucket S3. (AWS)
 
@@ -9,7 +9,7 @@ Pipeline ETL automatizado desenvolvido na estrutura do Databricks e armazenament
 Essse mini-projeto implementa um fluxo completo de **Extração, Transformação e Carga (ETL)** usando Python e armazena cada etapa em pastas de um bucket S3 na AWS.
 Orquestrado de hora em hora pelo Job do Databricks, com tratamento de erros, retries e envio de e-mail em caso de falha.
 Feito em arquitetura Medallion (Bronze, Silver e Gold)
-![Job](job_databricks.png)
+![Job](imgs/job_databricks.png)
 
 ### Extract
 
@@ -18,7 +18,7 @@ Consome dados climáticos de um CSV de vendas na camada Raw do bucket.
 ### Transform
 
 Padroniza os dados necessários para a camada Silver e deixa em formato amigável para análises posteriores em formatos de Delta na tabela Gold.
-![ETL](bronze_to_silver.png)
+![ETL](imgs/bronze_to_silver.png)
 
 ### Load
 
